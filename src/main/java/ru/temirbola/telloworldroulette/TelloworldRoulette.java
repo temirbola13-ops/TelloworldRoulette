@@ -44,7 +44,7 @@ public final class TelloworldRoulette extends JavaPlugin implements Listener {
         Material[] pool={Material.BRICK,Material.IRON_INGOT,Material.COPPER_INGOT,Material.GOLD_INGOT,Material.DIAMOND};
         new BukkitRunnable(){int t=tick; public void run(){
             if(!p.isOnline()||!p.getOpenInventory().getTopInventory().equals(inv)){cancel();return;}
-            for(int i=9;i<18;i++) inv.setItem(i,item(pool[random.nextInt(pool.length)],"§f"+pretty(pool[random.nextInt(0,1)])));
+            for(int i=9;i<18;i++) inv.setItem(i,item(pool[random.nextInt(pool.length)],"§7Крутим..."));
             t++; if(t>=18){cancel(); Material result=pool[random.nextInt(pool.length)]; int earned=switch(result){case BRICK->0;case IRON_INGOT->1;case COPPER_INGOT->2;case GOLD_INGOT->3;default->5;};
                 points.merge(p.getUniqueId(),earned,Integer::sum);
                 inv.setItem(13,item(result,"§aРезультат: "+result.name(),"§7Получено очков: §e"+earned,"§7Закрой меню и используй /roulette снова"));
