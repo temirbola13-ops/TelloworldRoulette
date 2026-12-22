@@ -1,0 +1,9 @@
+name: TelloworldRoulette
+version: 1.0.0
+main: ru.temirbola.telloworldroulette.TelloworldRoulette
+api-version: '1.21'
+author: temirbola13-ops
+commands:
+  roulette:
+    description: Открыть мини-игры Telloworld
+    usage: /roulette
